@@ -56,13 +56,13 @@ function App() {
               </div>
 
               <div className="social-links">
-                <a href="#" aria-label="GitHub">
+                <a href="https://github.com/briantosh" aria-label="GitHub">
                   GitHub
                 </a>
-                <a href="#" aria-label="LinkedIn">
+                <a href="https://www.linkedin.com/in/brian-gitonga-a07686355/" aria-label="LinkedIn">
                   LinkedIn
                 </a>
-                <a href="#" aria-label="Email">
+                <a href="mailto:brayangitonga001@gmail.com" aria-label="Email">
                   Email
                 </a>
               </div>
