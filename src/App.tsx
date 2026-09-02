@@ -46,7 +46,7 @@ function App() {
                   View My Work
                 </a>
                 <a
-                  href="public/BRIAN'S RESUME"
+                  href="/public/Brian-Gitonga-Resume.pdf"
                   download="BRIAN'S RESUME.pdf"
                   className="cv-download-button"
                   aria-label="Download BRIAN'S RESUME"
