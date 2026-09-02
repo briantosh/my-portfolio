@@ -47,9 +47,9 @@ function App() {
                 </a>
                 <a
                   href="/public/Brian-Gitonga-Resume.pdf"
-                  download="BRIAN'S RESUME.pdf"
+                  download="Brian-Gitonga-Resume.pdf"
                   className="cv-download-button"
-                  aria-label="Download BRIAN'S RESUME"
+                  aria-label="Download Brian-Gitonga-Resume.pdf"
                 >
                   <svg
                     className="cv-download-icon"
