@@ -17,10 +17,6 @@ function App() {
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
           </nav>
-
-          <a href="#contact" className="nav-button">
-            Hire Me
-          </a>
         </div>
       </header>
 
@@ -32,7 +28,7 @@ function App() {
               <p className="eyebrow">HELLO, I'M</p>
 
               <h1>
-                L.
+                BRIAN GITONGA
                 <br />
                 <span>IT & Software</span>
                 <br />
@@ -40,16 +36,30 @@ function App() {
               </h1>
 
               <p className="hero-description">
-                A Computer Science professional passionate about software
-                development, IT infrastructure, procurement technology, and
-                building practical digital solutions.
+                Dedicated and technically skilled IT Technical Support Professional with hands-on
+                experience in hardware and software troubleshooting, network support, system
+                configuration, installation, maintenance, and end-user assistance.
               </p>
 
               <div className="hero-buttons">
                 <a href="#projects" className="primary-button">
                   View My Work
                 </a>
-
+                <a
+                  href="public/BRIAN'S RESUME"
+                  download="BRIAN'S RESUME.pdf"
+                  className="cv-download-button"
+                  aria-label="Download BRIAN'S RESUME"
+                >
+                  <svg
+                    className="cv-download-icon"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14" />
+                  </svg>
+                  Download CV
+                </a>
                 <a href="#contact" className="secondary-button">
                   Contact Me
                 </a>
@@ -72,7 +82,7 @@ function App() {
               <div className="profile-glow"></div>
 
               <div className="profile-image">
-                <span>L</span>
+                <span>B</span>
               </div>
 
               <div className="floating-card card-one">
@@ -351,151 +361,151 @@ function App() {
 
         {/* Contact */}
         {/* Contact */}
-<section id="contact" className="contact-section">
-  <div className="container contact-container">
+        <section id="contact" className="contact-section">
+          <div className="container contact-container">
 
-    <div className="contact-intro">
-      <p className="eyebrow">GET IN TOUCH</p>
+            <div className="contact-intro">
+              <p className="eyebrow">GET IN TOUCH</p>
 
-      <h2>
-        Let's build something
-        <span> great together.</span>
-      </h2>
+              <h2>
+                Let's build something
+                <span> great together.</span>
+              </h2>
 
-      <p className="contact-description">
-        Whether you have a software project, IT challenge, technical
-        requirement, procurement opportunity, or simply want to discuss
-        an idea, feel free to reach out.
-      </p>
+              <p className="contact-description">
+                Whether you have a software project, IT challenge, technical
+                requirement, procurement opportunity, or simply want to discuss
+                an idea, feel free to reach out.
+              </p>
 
-      <div className="contact-details">
+              <div className="contact-details">
 
-        <a
-          href="mailto:brayangitonga001@gmail.com"
-          className="contact-detail"
-        >
-          <div className="contact-icon">✉</div>
+                <a
+                  href="mailto:brayangitonga001@gmail.com"
+                  className="contact-detail"
+                >
+                  <div className="contact-icon">✉</div>
 
-          <div>
-            <small>Email</small>
-            <strong>brayangitonga001@gmail.com</strong>
+                  <div>
+                    <small>Email</small>
+                    <strong>brayangitonga001@gmail.com</strong>
+                  </div>
+                </a>
+
+                <a
+                  href="tel:+254712345678"
+                  className="contact-detail"
+                >
+                  <div className="contact-icon">☎</div>
+
+                  <div>
+                    <small>Phone</small>
+                    <strong>0796029423</strong>
+                  </div>
+                </a>
+
+                <a
+                  href="https://wa.me/254796029423"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="contact-detail"
+                >
+                  <div className="contact-icon">💬</div>
+
+                  <div>
+                    <small>WhatsApp</small>
+                    <strong>Chat with me</strong>
+                  </div>
+                </a>
+
+              </div>
+
+              <div className="availability">
+                <span className="availability-dot"></span>
+                <div>
+                  <strong>Available for opportunities</strong>
+                  <small>Open to projects, collaborations and IT opportunities</small>
+                </div>
+              </div>
+            </div>
+
+            {/* Contact Form */}
+            <div className="contact-form-card">
+
+              <div className="form-header">
+                <h3>Send Me a Message</h3>
+                <p>
+                  Fill in the form and I'll get back to you as soon as possible.
+                </p>
+              </div>
+
+              <form
+                action="mailto:brayangitonga001@gmail.com"
+                method="POST"
+                encType="text/plain"
+              >
+
+                <div className="form-row">
+
+                  <div className="form-group">
+                    <label htmlFor="name">Your Name</label>
+
+                    <input
+                      type="text"
+                      id="name"
+                      name="Name"
+                      placeholder="Enter your name"
+                      required
+                    />
+                  </div>
+
+                  <div className="form-group">
+                    <label htmlFor="email">Email Address</label>
+
+                    <input
+                      type="email"
+                      id="email"
+                      name="Email"
+                      placeholder="you@example.com"
+                      required
+                    />
+                  </div>
+
+                </div>
+
+                <div className="form-group">
+                  <label htmlFor="subject">Subject</label>
+
+                  <input
+                    type="text"
+                    id="subject"
+                    name="Subject"
+                    placeholder="What would you like to discuss?"
+                    required
+                  />
+                </div>
+
+                <div className="form-group">
+                  <label htmlFor="message">Message</label>
+
+                  <textarea
+                    id="message"
+                    name="Message"
+                    rows={6}
+                    placeholder="Tell me about your project or enquiry..."
+                    required
+                  ></textarea>
+                </div>
+
+                <button type="submit" className="primary-button contact-submit">
+                  Send Message →
+                </button>
+
+              </form>
+            </div>
+
           </div>
-        </a>
-
-        <a
-          href="tel:+254712345678"
-          className="contact-detail"
-        >
-          <div className="contact-icon">☎</div>
-
-          <div>
-            <small>Phone</small>
-            <strong>0796029423</strong>
-          </div>
-        </a>
-
-        <a
-          href="https://wa.me/254796029423"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="contact-detail"
-        >
-          <div className="contact-icon">💬</div>
-
-          <div>
-            <small>WhatsApp</small>
-            <strong>Chat with me</strong>
-          </div>
-        </a>
-
-      </div>
-
-      <div className="availability">
-        <span className="availability-dot"></span>
-        <div>
-          <strong>Available for opportunities</strong>
-          <small>Open to projects, collaborations and IT opportunities</small>
-        </div>
-      </div>
-    </div>
-
-    {/* Contact Form */}
-    <div className="contact-form-card">
-
-      <div className="form-header">
-        <h3>Send Me a Message</h3>
-        <p>
-          Fill in the form and I'll get back to you as soon as possible.
-        </p>
-      </div>
-
-      <form
-        action="mailto:brayangitonga001@gmail.com"
-        method="POST"
-        encType="text/plain"
-      >
-
-        <div className="form-row">
-
-          <div className="form-group">
-            <label htmlFor="name">Your Name</label>
-
-            <input
-              type="text"
-              id="name"
-              name="Name"
-              placeholder="Enter your name"
-              required
-            />
-          </div>
-
-          <div className="form-group">
-            <label htmlFor="email">Email Address</label>
-
-            <input
-              type="email"
-              id="email"
-              name="Email"
-              placeholder="you@example.com"
-              required
-            />
-          </div>
-
-        </div>
-
-        <div className="form-group">
-          <label htmlFor="subject">Subject</label>
-
-          <input
-            type="text"
-            id="subject"
-            name="Subject"
-            placeholder="What would you like to discuss?"
-            required
-          />
-        </div>
-
-        <div className="form-group">
-          <label htmlFor="message">Message</label>
-
-          <textarea
-            id="message"
-            name="Message"
-            rows={6}
-            placeholder="Tell me about your project or enquiry..."
-            required
-          ></textarea>
-        </div>
-
-        <button type="submit" className="primary-button contact-submit">
-          Send Message →
-        </button>
-
-      </form>
-    </div>
-
-  </div>
-</section>
+        </section>
       </main>
 
       {/* Footer */}
