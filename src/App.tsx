@@ -46,10 +46,11 @@ function App() {
                   View My Work
                 </a>
                 <a
-                  href="/public/Brian-Gitonga-Resume.pdf"
-                  download="Brian-Gitonga-Resume.pdf"
+                  href="/Brian-Gitonga-CV.pdf"
+                  target="_blank"
+                  rel="noreferrer"
                   className="cv-download-button"
-                  aria-label="Download Brian-Gitonga-Resume.pdf"
+                  aria-label="View Brian-Gitonga-CV.pdf"
                 >
                   <svg
                     className="cv-download-icon"
@@ -58,7 +59,7 @@ function App() {
                   >
                     <path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14" />
                   </svg>
-                  Download CV
+                  View CV
                 </a>
                 <a href="#contact" className="secondary-button">
                   Contact Me
@@ -252,7 +253,12 @@ function App() {
                     <span>SQLite</span>
                   </div>
 
-                  <a href="#" className="project-link">
+                  <a
+                    href="https://github.com/briantosh"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="project-link"
+                  >
                     View Project →
                   </a>
                 </div>
@@ -279,7 +285,12 @@ function App() {
                     <span>Vite</span>
                   </div>
 
-                  <a href="#" className="project-link">
+                  <a
+                    href="https://github.com/briantosh"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="project-link"
+                  >
                     View Project →
                   </a>
                 </div>
@@ -287,25 +298,30 @@ function App() {
 
               <article className="project-card">
                 <div className="project-image flight">
-                  <span>FLIGHT</span>
+                  <span>OBAS</span>
                 </div>
 
                 <div className="project-content">
                   <p className="project-type">WEB SYSTEM</p>
-                  <h3>Flight Booking System</h3>
+                  <h3>Online Bursary system</h3>
 
                   <p>
-                    A web-based booking platform designed to manage flights,
-                    reservations, payments and digital itineraries.
+                    A web-based platform designed for students to apply for bursaries,
+                  payments and digital itineraries.
                   </p>
 
                   <div className="project-tags">
-                    <span>Django</span>
-                    <span>Python</span>
+                    <span>JavaScript</span>
+                    <span>React</span>
                     <span>MySQL</span>
                   </div>
 
-                  <a href="#" className="project-link">
+                  <a
+                    href="https://github.com/briantosh"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="project-link"
+                  >
                     View Project →
                   </a>
                 </div>
@@ -513,12 +529,12 @@ function App() {
         <div className="container footer-content">
           <div>
             <a href="#home" className="logo">
-              L<span>.</span>
+              B<span>.</span>
             </a>
             <p>IT & Software Professional</p>
           </div>
 
-          <p>© 2026 L. All rights reserved.</p>
+          <p>© 2026 B. All rights reserved.</p>
         </div>
       </footer>
     </div>
